@@ -1,0 +1,2 @@
+# Autonomous-Aerial-Repair-Inspection-System-for-Structural-Health-Monitoring-
+ This paper proposes AERIS-SHM, an autonomous drone system capable of damage detection, structural mapping, severity assessment, predictive analysis, and temporary repair using Shape Memory Alloy (SMA) patches. The integration of AI-based predictive maintenance and autonomous navigation represents a significant step toward intelligent .
